@@ -1,0 +1,5 @@
+name: wildfire-incident-command
+version: 1.0.0
+description: Real-world wildfire ICS simulation with hierarchical agents
+tasks: [task_1_containment, task_2_asset_protection, task_3_multi_front]
+tags: [wildfire, ICS, multi-agent, hierarchical-rl, openenv]
